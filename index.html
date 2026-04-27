@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VOIIDERA — Historias que dejan eco</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,serif;background:#0a0a0a;color:#e8e8e8}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 2rem;border-bottom:1px solid #222}
+.logo{font-size:1.4rem;letter-spacing:.2em;color:#fff}
+.nav-links a{color:#888;text-decoration:none;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;margin-left:1.5rem}
+.hero{padding:5rem 2rem 4rem;text-align:center;border-bottom:1px solid #222}
+.hero-label{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:#555;margin-bottom:1.5rem}
+.hero h1{font-size:2.8rem;font-weight:400;color:#fff;margin-bottom:1rem;line-height:1.2}
+.hero p{font-size:1rem;color:#888;max-width:500px;margin:0 auto 2rem;line-height:1.8}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+.tag{font-size:.7rem;padding:.3rem .9rem;border:1px solid #333;color:#666;letter-spacing:.05em}
+section{padding:3rem 2rem}
+.sec-title{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:#444;margin-bottom:2rem;padding-bottom:.75rem;border-bottom:1px solid #1a1a1a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:#1a1a1a}
+.card{background:#0a0a0a;padding:1.5rem;cursor:pointer;transition:background .2s}
+.card:hover{background:#111}
+.card-type{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:#444;margin-bottom:.5rem}
+.card-title{font-size:1rem;color:#ddd;margin-bottom:.5rem;line-height:1.4}
+.card-mood{font-size:.85rem;color:#666;line-height:1.6;font-style:italic}
+.card a{color:#888;font-size:.75rem;text-decoration:none;display:inline-block;margin-top:.75rem;border-bottom:1px solid #333}
+.card a:hover{color:#ccc}
+.emotions{display:flex;flex-wrap:wrap;gap:.75rem;padding:2rem}
+.emo{padding:.6rem 1.2rem;border:1px solid #1e1e1e;color:#555;font-size:.8rem;cursor:pointer;font-family:Georgia,serif;font-style:italic}
+.emo:hover{border-color:#444;color:#aaa}
+.list-item{display:flex;gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid #111;align-items:flex-start}
+.list-num{font-size:.7rem;color:#333;min-width:20px;padding-top:.2rem}
+.item-title{font-size:.95rem;color:#ccc;margin-bottom:.3rem}
+.item-mood{font-size:.8rem;color:#555;font-style:italic;line-height:1.5}
+.item-link a{color:#666;font-size:.75rem;text-decoration:none;border-bottom:1px solid #222}
+footer{padding:2rem;text-align:center;border-top:1px solid #111;color:#333;font-size:.75rem;letter-spacing:.1em}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">VOIIDERA</div>
+  <div class="nav-links">
+    <a href="#historias">historias</a>
+    <a href="#emociones">por emoción</a>
+    <a href="#musica">música</a>
+    <a href="#anime">anime</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-label">Revista cultural</div>
+  <h1>Historias que<br>dejan eco</h1>
+  <p>No son reseñas. Son señales. Cine, series, anime y música que te atraviesan cuando estás listo para escucharlas.</p>
+  <div class="tags">
+    <span class="tag">identidad</span>
+    <span class="tag">duelo</span>
+    <span class="tag">soledad</span>
+    <span class="tag">transformación</span>
+    <span class="tag">amor extraño</span>
+    <span class="tag">tiempo</span>
+  </div>
+</div>
+
+<section id="emociones">
+  <div class="sec-title">¿Qué estás sintiendo ahora mismo?</div>
+  <div class="emotions">
+    <div class="emo">me siento vacío</div>
+    <div class="emo">necesito llorar</div>
+    <div class="emo">quiero entenderme</div>
+    <div class="emo">me rompieron el corazón</div>
+    <div class="emo">quiero sentir algo</div>
+    <div class="emo">estoy en un cambio</div>
+    <div class="emo">necesito silencio</div>
+    <div class="emo">me siento perdido</div>
+  </div>
+</section>
+
+<section id="historias">
+  <div class="sec-title">Historias destacadas</div>
+  <div class="grid">
+    <div class="card">
+      <div class="card-type">Serie · Drama</div>
+      <div class="card-title">Severance</div>
+      <div class="card-mood">Para cuando sientes que vives dos vidas que no se comunican entre sí.</div>
+      <a href="https://amzn.to/TULINK1" target="_blank">ver en Amazon →</a>
+    </div>
+    <div class="card">
+      <div class="card-type">Película · Sci-fi</div>
+      <div class="card-title">Annihilation</div>
+      <div class="card-mood">Para cuando ya no sabes si lo que sientes es tuyo o aprendido.</div>
+      <a href="https://amzn.to/TULINK2" target="_blank">ver en Amazon →</a>
+    </div>
+    <div class="card">
+      <div class="card-type">Película · Drama</div>
+      <div class="card-title">Eternal Sunshine of the Spotless Mind</div>
+      <div class="card-mood">Para cuando quieres borrar a alguien y al mismo tiempo no puedes.</div>
+      <a href="https://amzn.to/TULINK3" target="_blank">ver en Amazon →</a>
+    </div>
+    <div class="card">
+      <div class="card-type">Serie · Thriller</div>
+      <div class="card-title">Dark</div>
+      <div class="card-mood">Para cuando sientes que el tiempo te tiene atrapado en un ciclo.</div>
+      <a href="https://amzn.to/TULINK4" target="_blank">ver en Amazon →</a>
+    </div>
+  </div>
+</section>
+
+<section id="musica">
+  <div class="sec-title">Música para estados de ánimo</div>
+  <div class="list-item">
+    <div class="list-num">01</div>
+    <div>
+      <div class="item-title">Bon Iver — For Emma, Forever Ago</div>
+      <div class="item-mood">Para cuando necesitas estar solo contigo mismo en invierno.</div>
+      <div class="item-link"><a href="https://amzn.to/TULINK5" target="_blank">escuchar en Amazon →</a></div>
+    </div>
+  </div>
+  <div class="list-item">
+    <div class="list-num">02</div>
+    <div>
+      <div class="item-title">Radiohead — OK Computer</div>
+      <div class="item-mood">Para cuando la modernidad se siente como una trampa.</div>
+      <div class="item-link"><a href="https://amzn.to/TULINK6" target="_blank">escuchar en Amazon →</a></div>
+    </div>
+  </div>
+  <div class="list-item">
+    <div class="list-num">03</div>
+    <div>
+      <div class="item-title">Portishead — Dummy</div>
+      <div class="item-mood">Para cuando el dolor se viste de calma.</div>
+      <div class="item-link"><a href="https://amzn.to/TULINK7" target="_blank">escuchar en Amazon →</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="anime">
+  <div class="sec-title">Anime que transforma</div>
+  <div class="grid">
+    <div class="card">
+      <div class="card-type">Anime · Psicológico</div>
+      <div class="card-title">Neon Genesis Evangelion</div>
+      <div class="card-mood">Para cuando tu mayor enemigo eres tú mismo.</div>
+      <a href="https://amzn.to/TULINK8" target="_blank">ver en Amazon →</a>
+    </div>
+    <div class="card">
+      <div class="card-type">Anime · Drama</div>
+      <div class="card-title">Violet Evergarden</div>
+      <div class="card-mood">Para cuando aprendes a nombrar lo que sentiste.</div>
+      <a href="https://amzn.to/TULINK9" target="_blank">ver en Amazon →</a>
+    </div>
+    <div class="card">
+      <div class="card-type">Anime · Existencial</div>
+      <div class="card-title">Mushishi</div>
+      <div class="card-mood">Para cuando necesitas silencio y asombro al mismo tiempo.</div>
+      <a href="https://amzn.to/TULINK10" target="_blank">ver en Amazon →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  VOIIDERA · historias que dejan eco
+</footer>
+
+</body>
+  </html>
